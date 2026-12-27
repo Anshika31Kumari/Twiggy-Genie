@@ -1,3 +1,5 @@
+
+import os
 from contextvars import ContextVar
 
 import httpx
@@ -6,7 +8,10 @@ from mcp.server.fastmcp import FastMCP
 from app.security import verify_access_token
 
 
-API_URL = "http://127.0.0.1:8000"
+API_URL = os.getenv(
+    "TWIGGY_API_URL",
+    "http://127.0.0.1:8000"
+)
 
 current_access_token = ContextVar(
     "current_access_token",
@@ -111,7 +116,7 @@ async def api_request(method, endpoint, **kwargs):
 
     except httpx.RequestError:
         return {
-            "error": "Commerce API is unavailable. Please start the backend."
+            "error": "Commerce API is unavailable."
         }
 
 

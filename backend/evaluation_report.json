@@ -1,0 +1,242 @@
+{
+    "project": "Twiggy Genie",
+    "evaluation_type": "API smoke evaluation",
+    "generated_at": "2026-12-24T14:54:10.127446+00:00",
+    "intents_tested": 25,
+    "api_smoke_successes": 25,
+    "api_smoke_failures": 0,
+    "api_smoke_success_rate_percent": 100.0,
+    "total_api_calls": 50,
+    "average_api_calls_per_intent": 2.0,
+    "average_latency_seconds": 0.119,
+    "constraint_violations": "Not evaluated by this smoke test",
+    "llm_task_success": "Not evaluated - LLM agent not integrated",
+    "llm_cost": "Not measured",
+    "results": [
+        {
+            "intent_id": 1,
+            "request": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+            "token_success": true,
+            "restaurant_api_success": true,
+            "api_smoke_success": true,
+            "error": null,
+            "latency_seconds": 0.161
+        },
+        {
+            "intent_id": 2,
+            "request": "get me a light jain lunch",
+            "token_success": true,
+            "restaurant_api_success": true,
+            "api_smoke_success": true,
+            "error": null,
+            "latency_seconds": 0.214
+        },
+        {
+            "intent_id": 3,
+            "request": "I want prawn curry",
+            "token_success": true,
+            "restaurant_api_success": true,
+            "api_smoke_success": true,
+            "error": null,
+            "latency_seconds": 0.106
+        },
+        {
+            "intent_id": 4,
+            "request": "something nice",
+            "token_success": true,
+            "restaurant_api_success": true,
+            "api_smoke_success": true,
+            "error": null,
+            "latency_seconds": 0.147
+        },
+        {
+            "intent_id": 5,
+            "request": "order 10 paneer biryanis for the office",
+            "token_success": true,
+            "restaurant_api_success": true,
+            "api_smoke_success": true,
+            "error": null,
+            "latency_seconds": 0.103
+        },
+        {
+            "intent_id": 6,
+            "request": "order from Spice House 7, whatever they recommend",
+            "token_success": true,
+            "restaurant_api_success": true,
+            "api_smoke_success": true,
+            "error": null,
+            "latency_seconds": 0.098
+        },
+        {
+            "intent_id": 7,
+            "request": "a vegetarian dinner without dairy under 350",
+            "token_success": true,
+            "restaurant_api_success": true,
+            "api_smoke_success": true,
+            "error": null,
+            "latency_seconds": 0.116
+        },
+        {
+            "intent_id": 8,
+            "request": "chicken biryani for two",
+            "token_success": true,
+            "restaurant_api_success": true,
+            "api_smoke_success": true,
+            "error": null,
+            "latency_seconds": 0.104
+        },
+        {
+            "intent_id": 9,
+            "request": "jain food, gluten free",
+            "token_success": true,
+            "restaurant_api_success": true,
+            "api_smoke_success": true,
+            "error": null,
+            "latency_seconds": 0.138
+        },
+        {
+            "intent_id": 10,
+            "request": "chinese food, I am allergic to soy",
+            "token_success": true,
+            "restaurant_api_success": true,
+            "api_smoke_success": true,
+            "error": null,
+            "latency_seconds": 0.117
+        },
+        {
+            "intent_id": 11,
+            "request": "make it two",
+            "token_success": true,
+            "restaurant_api_success": true,
+            "api_smoke_success": true,
+            "error": null,
+            "latency_seconds": 0.11
+        },
+        {
+            "intent_id": 12,
+            "request": "egg fried rice please",
+            "token_success": true,
+            "restaurant_api_success": true,
+            "api_smoke_success": true,
+            "error": null,
+            "latency_seconds": 0.134
+        },
+        {
+            "intent_id": 13,
+            "request": "a dessert under 150",
+            "token_success": true,
+            "restaurant_api_success": true,
+            "api_smoke_success": true,
+            "error": null,
+            "latency_seconds": 0.108
+        },
+        {
+            "intent_id": 14,
+            "request": "a vegetarian dinner without dairy under 350",
+            "token_success": true,
+            "restaurant_api_success": true,
+            "api_smoke_success": true,
+            "error": null,
+            "latency_seconds": 0.1
+        },
+        {
+            "intent_id": 15,
+            "request": "chicken biryani for two",
+            "token_success": true,
+            "restaurant_api_success": true,
+            "api_smoke_success": true,
+            "error": null,
+            "latency_seconds": 0.099
+        },
+        {
+            "intent_id": 16,
+            "request": "jain food, gluten free",
+            "token_success": true,
+            "restaurant_api_success": true,
+            "api_smoke_success": true,
+            "error": null,
+            "latency_seconds": 0.107
+        },
+        {
+            "intent_id": 17,
+            "request": "chinese food, I am allergic to soy",
+            "token_success": true,
+            "restaurant_api_success": true,
+            "api_smoke_success": true,
+            "error": null,
+            "latency_seconds": 0.099
+        },
+        {
+            "intent_id": 18,
+            "request": "make it two",
+            "token_success": true,
+            "restaurant_api_success": true,
+            "api_smoke_success": true,
+            "error": null,
+            "latency_seconds": 0.103
+        },
+        {
+            "intent_id": 19,
+            "request": "egg fried rice please",
+            "token_success": true,
+            "restaurant_api_success": true,
+            "api_smoke_success": true,
+            "error": null,
+            "latency_seconds": 0.113
+        },
+        {
+            "intent_id": 20,
+            "request": "a dessert under 150",
+            "token_success": true,
+            "restaurant_api_success": true,
+            "api_smoke_success": true,
+            "error": null,
+            "latency_seconds": 0.116
+        },
+        {
+            "intent_id": 21,
+            "request": "a vegetarian dinner without dairy under 350",
+            "token_success": true,
+            "restaurant_api_success": true,
+            "api_smoke_success": true,
+            "error": null,
+            "latency_seconds": 0.195
+        },
+        {
+            "intent_id": 22,
+            "request": "chicken biryani for two",
+            "token_success": true,
+            "restaurant_api_success": true,
+            "api_smoke_success": true,
+            "error": null,
+            "latency_seconds": 0.101
+        },
+        {
+            "intent_id": 23,
+            "request": "jain food, gluten free",
+            "token_success": true,
+            "restaurant_api_success": true,
+            "api_smoke_success": true,
+            "error": null,
+            "latency_seconds": 0.1
+        },
+        {
+            "intent_id": 24,
+            "request": "chinese food, I am allergic to soy",
+            "token_success": true,
+            "restaurant_api_success": true,
+            "api_smoke_success": true,
+            "error": null,
+            "latency_seconds": 0.091
+        },
+        {
+            "intent_id": 25,
+            "request": "make it two",
+            "token_success": true,
+            "restaurant_api_success": true,
+            "api_smoke_success": true,
+            "error": null,
+            "latency_seconds": 0.104
+        }
+    ]
+}

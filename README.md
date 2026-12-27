@@ -1,3 +1,4 @@
+
 # Twiggy Genie 🍽️
 
 **AI-Powered Food Ordering Platform using Gemini AI, FastAPI and MCP**
@@ -16,12 +17,34 @@ Twiggy Genie allows users to order food through natural language conversations w
 - MCP integration for AI tool calling
 - Dietary preference and allergen validation
 - Restaurant availability checks
+- Visible AI tool calls and results in the chat interface
+
+## 🖥️ Application Screenshots
+
+### 1. Sign In
+
+![Twiggy Genie Sign In](docs/screenshots/signin.png)
+
+### 2. Dashboard
+
+![Twiggy Genie Dashboard](docs/screenshots/dashboard.png)
+
+### 3. AI Food Ordering Conversation
+
+The following screenshots demonstrate restaurant discovery, menu browsing, cart management, and order preview through conversational AI.
+
+![AI Ordering Demo - Restaurant Search](docs/screenshots/ai-ordering-demo1.png)
+
+![AI Ordering Demo - Menu and Cart](docs/screenshots/ai-ordering-demo2.png)
+
+![AI Ordering Demo - Order Preview](docs/screenshots/ai-ordering-demo3.png)
 
 ## 🛠️ Tech Stack
 
 **Frontend**
 - React
 - Vite
+- JavaScript
 - CSS
 
 **Backend**
@@ -40,33 +63,71 @@ Twiggy Genie allows users to order food through natural language conversations w
 
 ```text
 Twiggy_Genie/
+│
 ├── backend/
 │   ├── app/
 │   │   ├── routers/
+│   │   │   ├── auth.py
+│   │   │   ├── cart.py
+│   │   │   ├── chat.py
+│   │   │   ├── eval.py
+│   │   │   ├── menu.py
+│   │   │   ├── orders.py
+│   │   │   ├── restaurants.py
+│   │   │   └── users.py
+│   │   ├── config.py
+│   │   ├── database.py
+│   │   ├── dependencies.py
 │   │   ├── main.py
 │   │   ├── mcp_server.py
 │   │   ├── models.py
-│   │   └── ...
+│   │   ├── schemas.py
+│   │   ├── security.py
+│   │   └── seed.py
+│   ├── .env.example
+│   ├── eval.py
+│   ├── evaluation_report.json
 │   ├── requirements.txt
-│   └── .env.example
+│   └── test_gemini.py
+│
 ├── frontend/
+│   ├── public/
 │   └── src/
+│       ├── api.js
+│       ├── App.css
+│       ├── App.jsx
+│       ├── index.css
+│       └── main.jsx
+│
 ├── twiggy_genie_v1/
-│   ├── restaurants.csv
 │   ├── dishes.csv
-│   ├── restaurants.json
 │   ├── dishes.json
-│   └── intents.json
+│   ├── intents.json
+│   ├── restaurants.csv
+│   ├── restaurants.json
+│   └── README.md
+│
+├── docs/
+│   └── screenshots/
+│       ├── signin.png
+│       ├── dashboard.png
+│       ├── ai-ordering-demo1.png
+│       ├── ai-ordering-demo2.png
+│       └── ai-ordering-demo3.png
+│
+├── tests/
+├── .gitignore
+├── ARCHITECTURE.md
 └── README.md
 ```
 
 ## ⚙️ Setup Instructions
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Anshika31Kumari/Twiggy-Genie
-cd Twiggy_Genie
+git clone https://github.com/Anshika31Kumari/Twiggy-Genie.git
+cd Twiggy-Genie
 ```
 
 ### 2. Backend Setup
@@ -100,7 +161,7 @@ uvicorn app.main:app --reload
 
 Backend URL: `http://127.0.0.1:8000`
 
-API documentation: `http://127.0.0.1:8000/docs`
+API Documentation: `http://127.0.0.1:8000/docs`
 
 ### 3. MCP Server Setup
 
@@ -130,7 +191,7 @@ Frontend URL: `http://localhost:5173`
 
 ## 🔧 MCP Tools
 
-Twiggy Genie provides the following MCP tools:
+Twiggy Genie provides the following eight MCP tools:
 
 1. `search_restaurants`
 2. `get_menu`
@@ -141,13 +202,13 @@ Twiggy Genie provides the following MCP tools:
 7. `track_order`
 8. `cancel_order`
 
-Order placement requires explicit user confirmation and a valid order preview confirmation ID.
+Order placement requires explicit user confirmation and a valid, unexpired, one-time order preview confirmation ID.
 
 ## 🛡️ Security
 
 - Password-based authentication
 - JWT authentication
-- Dietary and allergen checks
+- Dietary preference and allergen checks
 - Confirmation before placing orders
 - Environment variables for sensitive configuration
 - `.env` files excluded from Git
@@ -157,6 +218,11 @@ Order placement requires explicit user confirmation and a valid order preview co
 The project includes an evaluation script and an evaluation report.
 
 The current automated evaluation report covers 25 API smoke-test cases. It should not be interpreted as 25 complete end-to-end AI ordering scenarios.
+
+## 📚 Documentation
+
+- [System Architecture](ARCHITECTURE.md)
+- [Dataset Documentation](twiggy_genie_v1/README.md)
 
 ## 👩‍💻 Author
 

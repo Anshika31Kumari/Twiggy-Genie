@@ -6,6 +6,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from app.database import Base, engine
 from app import models
+from app.seed import seed_database
 from app.routers import (
     auth,
     users,
@@ -21,6 +22,7 @@ from app.routers import (
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     Base.metadata.create_all(bind=engine)
+    seed_database()
     yield
 
 

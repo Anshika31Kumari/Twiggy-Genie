@@ -4,6 +4,7 @@ from contextvars import ContextVar
 
 import httpx
 from mcp.server.fastmcp import FastMCP
+from mcp.server.transport_security import TransportSecuritySettings
 
 from app.security import verify_access_token
 
@@ -20,7 +21,18 @@ current_access_token = ContextVar(
 
 mcp = FastMCP(
     "Twiggy Genie",
-    stateless_http=True
+    stateless_http=True,
+    transport_security=TransportSecuritySettings(
+        allowed_hosts=[
+            "twiggy-genie-mcp-d7os.onrender.com",
+            "twiggy-genie-mcp-d7os.onrender.com:*"
+        ],
+        allowed_origins=[
+            "http://localhost:*",
+            "http://127.0.0.1:*",
+            "https://twiggy-genie-frontend-mj1v.onrender.com"
+        ]
+    )
 )
 
 
